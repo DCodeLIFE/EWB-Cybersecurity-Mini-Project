@@ -1,0 +1,15 @@
+# Nmap 7.99 scan initiated Thu Dec 24 11:07:13 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 1524,3632,5900,6667,8180 -oN challenge.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00056s latency).
+
+PORT     STATE SERVICE   VERSION
+1524/tcp open  bindshell Metasploitable root shell
+3632/tcp open  distccd   distccd v1 ((GNU) 4.2.4 (Ubuntu 4.2.4-1ubuntu4))
+5900/tcp open  vnc       VNC (protocol 3.3)
+6667/tcp open  irc       UnrealIRCd
+8180/tcp open  http      Apache Tomcat/Coyote JSP engine 1.1
+MAC Address: 08:00:27:14:DE:7B (Oracle VirtualBox virtual NIC)
+Service Info: Host: irc.Metasploitable.LAN
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 24 11:07:28 2026 -- 1 IP address (1 host up) scanned in 14.90 seconds
